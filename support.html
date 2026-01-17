@@ -1,0 +1,127 @@
+<!-- support.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PillKit — Support</title>
+  <meta name="description" content="Support page for PillKit" />
+  <style>
+    :root{
+      --bg:#F2F2F4; --card:#FFFFFF; --text:#0F172A; --muted:#475569; --line:#E5E7EB; --accent:#2563EB;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg)}
+    .wrap{max-width:860px;margin:0 auto;padding:28px 18px 40px}
+    header{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;flex-direction:column;gap:2px}
+    .brand b{font-size:16px}
+    .brand span{color:var(--muted);font-size:13px}
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:10px;border:1px solid transparent}
+    nav a:hover{border-color:var(--line);background:#fff}
+    nav a[aria-current="page"]{color:var(--text);border-color:var(--line);background:#fff}
+    main{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px}
+    h1{margin:0 0 6px;font-size:24px;letter-spacing:-0.02em}
+    .meta{margin:0 0 18px;color:var(--muted);font-size:13px}
+    h2{margin:22px 0 8px;font-size:16px}
+    p{margin:0 0 10px}
+    ul{margin:8px 0 12px;padding-left:18px}
+    li{margin:6px 0}
+    a{color:var(--accent)}
+    .card{
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:14px 14px;
+      background:#fff;
+      margin:12px 0 0;
+    }
+    .btn{
+      display:inline-block;
+      padding:10px 12px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      text-decoration:none;
+      color:var(--text);
+      background:#fff;
+    }
+    .btn:hover{border-color:#CBD5E1}
+    footer{margin-top:14px;color:var(--muted);font-size:13px;padding:0 2px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    code{background:#F8FAFC;border:1px solid #E2E8F0;padding:2px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <b>PillKit</b>
+        <span>Support</span>
+      </div>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support</h1>
+      <p class="meta">
+        Need help? Email <a href="mailto:matvey0501@gmail.com">matvey0501@gmail.com</a>
+      </p>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p>
+          Please include:
+        </p>
+        <ul>
+          <li>Your device model and iOS version</li>
+          <li>What you expected to happen vs what happened</li>
+          <li>Screenshots (if possible)</li>
+        </ul>
+        <p>
+          <a class="btn" href="mailto:matvey0501@gmail.com?subject=PillKit%20Support">Email Support</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Subscriptions</h2>
+        <ul>
+          <li><b>Restore Purchases:</b> use the “Restore Purchases” button in the app/paywall.</li>
+          <li><b>Cancel:</b> open iOS Settings → Apple ID → Subscriptions.</li>
+          <li><b>Billing:</b> handled by Apple. We do not see your payment details.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>FAQ</h2>
+        <p><b>Where is my data stored?</b><br/>Your kit is stored on your device.</p>
+        <p><b>How do expiry alerts work?</b><br/>If enabled, the app schedules local notifications. Make sure notifications are allowed for PillKit in iOS Settings.</p>
+        <p><b>Export not working?</b><br/>Ensure you have Pro if export is a Pro feature, and try again after restarting the app.</p>
+      </div>
+
+      <div class="card">
+        <h2>Legal</h2>
+        <p>
+          <a href="privacy.html">Privacy Policy</a><br/>
+          <a href="terms.html">Terms of Service</a>
+        </p>
+      </div>
+
+      <p style="margin-top:18px;color:#475569;font-size:13px;">
+        Tip: If you’re reporting a bug, add the app version (e.g., <code>1.0.0</code>) from the App Store listing.
+      </p>
+    </main>
+
+    <footer>
+      <span>© <span id="y"></span> PillKit</span>
+      <span><a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a></span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
